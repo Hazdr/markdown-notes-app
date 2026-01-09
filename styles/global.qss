@@ -1,0 +1,81 @@
+QMainWindow {
+    background-color: #191919;
+    color: #e0e0e0;
+}
+
+QWidget {
+    background-color: #191919;
+    color: #e0e0e0;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+/* Sidebar */
+QListWidget {
+    background-color: #202020;
+    border-right: 1px solid #2d2d2d;
+    outline: none;
+    padding: 10px;
+}
+
+QListWidget::item {
+    height: 32px;
+    padding: 5px;
+    border-radius: 4px;
+    color: #999999;
+}
+
+QListWidget::item:hover {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+}
+
+QListWidget::item:selected {
+    background-color: #37352f;
+    color: #e0e0e0;
+}
+
+/* Editor Area - Notion style */
+QScrollArea {
+    border: none;
+    background-color: #191919;
+}
+
+/* The container widget inside ScrollArea */
+QWidget#qt_scrollarea_viewport > QWidget {
+    background-color: #191919; 
+}
+
+/* Editor */
+QTextEdit, QPlainTextEdit, QTextBrowser {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border: none;
+    padding: 10px;
+    selection-background-color: #264f78;
+    line-height: 1.5;
+}
+
+/* Splitter */
+QSplitter::handle {
+    background-color: #2d2d2d;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: #191919;
+    width: 12px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #424242;
+    min-height: 20px;
+    border-radius: 6px;
+    margin: 2px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}

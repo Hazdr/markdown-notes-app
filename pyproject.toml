@@ -1,0 +1,10 @@
+[project]
+name = "markdown-notes-app"
+version = "0.1.0"
+description = "A simple markdown notes app with PyQt6"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PyQt6",
+    "markdown",
+]
