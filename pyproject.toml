@@ -7,4 +7,5 @@ requires-python = ">=3.12"
 dependencies = [
     "PyQt6",
     "markdown",
+    "pyqt6-webengine>=6.10.0",
 ]
